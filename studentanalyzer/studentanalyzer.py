@@ -103,31 +103,31 @@ def check_good_standing(overall_grade, attendance):
 str(check_good_standing(overall_grade, attendance))
 def check_support(overall_grade, attendance):
    if overall_grade < 70 or attendance < 80:
-       print("Additional support: RECOMMENDED")
+       print("Extra support: RECOMMENDED")
    else:
-       print("Additional support: NOT NEEDED")
+       print("Extra support: NOT NEEDED")
 
 str(check_support(overall_grade, attendance))
 def grade_level_message(grade_level):
    if grade_level == 9:
-       print("Welcome to your first year Freshman!!")
+       print("Welcome to Freshman year!!!")
    elif grade_level == 10:
-       print("One year down, 3 more to go!!!")
+       print("Three years left !!!")
    elif grade_level == 11:
-       print("3 out of 4?, you can do this!!!")
+       print("Two years left!!!")
    elif grade_level == 12:
-       print("Home Stretch, YOU CAN DO THIS!!!")
+       print("Home Stretch!!!")
    else:
        print("Invalid grade level.")
 
 str(grade_level_message(grade_level))
 def strongest_category(student_average, quiz_average, test_average):
    if student_average >= quiz_average and student_average >= test_average:
-       print("Strongest Category: Assignments")
+       print("Best Category: Assignments")
    elif quiz_average >= student_average and quiz_average >= test_average:
-       print("Strongest Category: Quizzes")
+       print("Best Category: Quizzes")
    else:
-       print("Strongest Category: Tests")
+       print("Best Category: Tests")
 
 str(strongest_category(student_average, quiz_average, test_average))
 
